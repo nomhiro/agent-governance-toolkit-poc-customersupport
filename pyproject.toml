@@ -1,0 +1,17 @@
+[project]
+name = "agent-governance-toolkit-poc"
+version = "0.1.0"
+description = "Agent Governance Toolkit PoC - Customer Support Agent with full 6-component governance"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "agent-framework-core>=1.0.0b260107",
+    "agent-framework-azurefunctions>=1.0.0b260107",
+    "agent-os-kernel>=2.1.0",
+    "agentmesh-platform>=2.1.0",
+    "agent-sre>=2.1.0",
+    "azure-identity>=1.25.0",
+    "python-dotenv>=1.0.0",
+    "rich>=13.0.0",
+    "cryptography>=43.0.0",
+]

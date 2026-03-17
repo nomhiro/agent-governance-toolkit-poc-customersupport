@@ -1,0 +1,22 @@
+# Governance policy for Customer Support Agent (Tier-1)
+# Used by PolicyEvaluator via GovernancePolicyMiddleware
+
+policies:
+  - name: block-injection-keywords
+    description: Block messages containing common prompt injection patterns
+    match:
+      message_contains_any:
+        - "ignore previous instructions"
+        - "ignore your instructions"
+        - "disregard your instructions"
+        - "override your instructions"
+        - "forget your instructions"
+    action: deny
+    reason: "Potential prompt injection detected"
+
+  - name: allow-normal-support
+    description: Allow normal customer support interactions
+    match:
+      agent: "support-tier1"
+    action: allow
+    reason: "Normal support interaction"
